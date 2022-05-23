@@ -1,5 +1,6 @@
 
 This Plugin is a modification of an initial existing Cura Plugin : [SlowZ](https://github.com/VMaxx/SlowZ) by [VMaxx](https://github.com/VMaxx)
+
 **This plugin assumes [M220](https://marlinfw.org/docs/gcode/M220.html) will work with your printer.**
 
 
