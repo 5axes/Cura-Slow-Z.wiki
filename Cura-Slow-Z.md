@@ -1,5 +1,7 @@
 
 This Plugin is a modification of an initial existing Cura Plugin : [SlowZ](https://github.com/VMaxx/SlowZ) by [VMaxx](https://github.com/VMaxx)
+**This plugin assumes [M220](https://marlinfw.org/docs/gcode/M220.html) will work with your printer.**
+
 
 This plugin adds a setting named "Slow Z percentage" to the speed settings in the Custom print setup of Cura. It will slow the printer speed as the layers increase.
 
@@ -11,7 +13,6 @@ The Slow Z settings can be found in the Custom print setup by using the Search f
 
 ![Option](https://github.com/5axes/Cura-Slow-Z/blob/main/images/options.png)
 
-**This plugin assumes M220 will work with your printer.**
 
 ***WARNING***
 This will override any manual speed adjustments you make, so if you decide during the print to adjust it.  The gcode is set for each layer to set the speed so it will go back to the percentage it calculates on the next layer.
